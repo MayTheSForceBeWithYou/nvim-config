@@ -14,9 +14,8 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
-  -- Example: your local ADO plugin (adjust the path)
   {
-    dir = "~/dev/Azure/ado-vim-plugin",
+    dir = "~/dev/Azure/much-ADO-about-nvim",
     name = "ado.nvim",
     config = function()
       require("ado").setup({})
